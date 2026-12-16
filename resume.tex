@@ -1,0 +1,235 @@
+%-------------------------
+% Resume in Latex
+% Author : Julio Milani
+% Based off of: https://github.com/jakegut/resume
+% License : MIT
+%------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[brazil]{babel}
+\usepackage{tabularx}
+% \input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+% custom packages and commands
+\usepackage{academicons}
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+
+\definecolor{linkcolor}{HTML}{0245b3}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+% \pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\footnotesize#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\footnotesize #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+% \renewcommand\labelitemii{-}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+    
+    %----------HEADING----------
+    % \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    %   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+    %   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+    % \end{tabular*}
+    
+    \begin{center}
+        \textbf{\Huge \scshape Julio Cezar Christ Milani} \\ \vspace{1pt}
+        \small +55 45 99861-0979 $|$ 
+        \href{mailto:julio.cezar.milani@protonmail.com}{\faEnvelope\ \underline{julio.cezar.milani@protonmail.com}} $|$ 
+        \href{https://github.com/jccm001}{\faGithub\ \underline{Github}} $|$
+        \href{http://lattes.cnpq.br/0522054208290197}{\aiLattes\ \underline{Lattes}} $|$
+        \href{https://br.linkedin.com/in/jccm001/}{\faLinkedin\ \underline{LinkedIn}}
+    \end{center}
+    
+
+    %----------------------------------------
+    \section{Sobre}
+        \begin{itemize}[leftmargin=0.15in, label={}]
+            \small\item{
+                \par Graduando em Engenharia de Controle e Automação na UFSC (formatura prevista para mar/2027), com experiência em pesquisa aplicada pelo \href{https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/prh-anp-programa-de-formacao-de-recursos-humanos}{\underline{PRH-ANP}} em análise de vibrações e testes automatizados em Python e LabVIEW. Possuo conhecimento em programação, sistemas embarcados e atuação como capitão da equipe de robótica ROBOTA UFSC, bem como base prévia na Engenharia Eletrônica. Interesse em automação, instrumentação e eletrônica de baixo nível. % GENÉRICO
+
+                % \par Graduando em Engenharia de Controle e Automação na UFSC (formatura prevista para mar/2027), com experiência em pesquisa aplicada pelo \href{https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/prh-anp-programa-de-formacao-de-recursos-humanos}{\underline{PRH-ANP}} em análise de vibrações e testes automatizados em Python e LabVIEW. Possuo conhecimento em programação, sistemas embarcados e atuação como capitão da equipe de robótica ROBOTA UFSC, bem como uma base prévia na Engenharia Eletrônica. Interesse em automação, robótica e eletrônica de baixo nível. % VIBRAÇÕES
+
+                % \par Graduando em Engenharia de Controle e Automação na UFSC (formatura prevista para mar/2027), com experiência em pesquisa aplicada pelo \href{https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/prh-anp-programa-de-formacao-de-recursos-humanos}{\underline{PRH-ANP}} em análise de vibrações e testes automatizados em Python e LabVIEW. Possuo conhecimento em programação, sistemas embarcados e atuação como capitão da equipe de robótica ROBOTA UFSC, bem como uma base prévia na Engenharia Eletrônica. Interesse em automação, robótica e eletrônica de baixo nível. % AUTOMAÇÃO
+
+                % \par Graduando em Engenharia de Controle e Automação na UFSC (formatura prevista para mar/2027), com experiência em pesquisa aplicada pelo \href{https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/prh-anp-programa-de-formacao-de-recursos-humanos}{\underline{PRH-ANP}} em análise de vibrações e testes automatizados em Python e LabVIEW. Possuo conhecimento em programação, sistemas embarcados e atuação como capitão da equipe de robótica ROBOTA UFSC, bem como uma base prévia na Engenharia Eletrônica. Interesse em automação, robótica e eletrônica de baixo nível. % SOFTWARE
+            }
+        \end{itemize}
+    
+    
+    %----------------------------------------
+    \section{Formação Acadêmica}
+        \resumeSubHeadingListStart
+            \resumeSubheading
+                {(UFSC) Universidade Federal de Santa Catarina}{Florianópolis - SC}
+                {Bacharelado em Engenharia de Controle e Automação}{Jan. 2023 -- Mar. 2027}
+            \resumeSubheading
+                {(UFSC) Universidade Federal de Santa Catarina}{Florianópolis - SC}
+                {Bacharelado em Engenharia Eletrônica (Transferência para Eng. de Controle e Automação)}{Ago. 2018 -- Dez. 2022}
+        \resumeSubHeadingListEnd
+    
+    
+    %----------------------------------------
+    \section{Experiência}
+        \resumeSubHeadingListStart
+            \resumeSubheading
+                % {\href{https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/prh-anp-programa-de-formacao-de-recursos-humanos}{\underline{Programa de Formação de Recursos Humanos da ANP}}}{Presencial, Florianópolis - SC}
+                {Programa de Formação de Recursos Humanos da ANP}{Florianópolis - SC}
+                {Bolsista de Pesquisa - Graduação}{Dez. 2024 -- Dez. 2026}
+                \resumeItemListStart
+                    \resumeItem{Modelagem, desenvolvimento e validação de uma bancada de ensaios com plataforma de Stewart de alta precisão com 6 graus de liberdade;}
+                    \resumeItem{Testes automatizados em \textit{Python} e \textit{LabVIEW} para simulação de vibração de pisos não inerciais de plataformas \textit{offshore}, em auxílio a medição com câmera de alta velocidade;} 
+                    \resumeItem{Desenvolvimento de interface, controle e aquisição de dados com a bancada;}
+                    \resumeItem{\href{https://noticias.ufsc.br/2026/11/estudante-da-ufsc-recebe-premio-em-evento-da-agencia-nacional-do-petroleo-e-gas-e-biocombustiveis/}{\underline{Trabalho premiado com o 3º lugar}} entre as apresentações orais no \href{https://www.encontronacionalprhanp.com.br}{\underline{Encontro Nacional do PRH-ANP 2026}}.}
+                \resumeItemListEnd
+                
+            \resumeSubheading
+                % {\href{https://www.instagram.com/robota.ufsc/}{\textunderscore{Equipe de Robótica Móvel ROBOTA -- UFSC}}}{Presencial, Florianópolis - SC}
+                {Equipe de Robótica Móvel ROBOTA -- UFSC}{Florianópolis - SC}
+                {Capitão}{Jan. 2024 -- Dez. 2024}
+                \resumeItemListStart
+                    \resumeItem{Liderança geral de 35 membros, coordenando o planejamento estratégico e financeiro, organização e participação em competições regionais e nacionais;}
+                    \resumeItem{Captação e gestão de 6 mil reais através de edital do Fundo Catarina;}
+                    \resumeItem{Organização e reestruturação da Semana Acadêmica de Automação e Controle (SAAC) e representação oficial da equipe em instâncias acadêmicas.}
+                \resumeItemListEnd
+              
+               \resumeSubSubheading
+                {Diretor de Projetos}{Jul. 2023 -- Dez. 2023}
+                \resumeItemListStart
+                   \resumeItem{Acompanhamento semanal e coordenação técnica e de cronograma de 4 projetos simultâneos com equipes multidisciplinares integrando frentes de eletrônica, mecânica e \textit{software};}
+                   \resumeItem{Condução de revisões de projeto, especificações técnicas e organização de processos seletivos.}
+                \resumeItemListEnd
+              
+               \resumeSubSubheading
+                {Membro de Equipe}{Ago. 2022 -- Jun. 2023}
+                \resumeItemListStart
+                   \resumeItem{Desenvolvimento de \textit{firmware} em C/C++ para Arduino para um robô de combate;}
+                   \resumeItem{Modelagem em \textit{SolidWorks} e \textit{KiCad} de um robô de sumô;}
+                   \resumeItem{Participação na Semana de Ensino, Pesquisa e Extensão da UFSC (SEPEX).}
+                \resumeItemListEnd
+        
+      \resumeSubHeadingListEnd
+    
+
+    %----------------------------------------
+    \section{Projetos}
+        \resumeSubHeadingListStart
+          \resumeProjectHeading
+              {\textbf{UFSC} $|$ \emph{Projetos Acadêmicos}}{}
+              \resumeItemListStart
+                \resumeItem{Prototipagem de sensor IoT para monitoramento de umidade em estufas de secagem;}
+                \resumeItem{Instrumentação e controle em malha fechada e supervisório para um motor DC utilizando encoder óptico;}
+                \resumeItem{Sistema de estabilização giroscópica de um veículo instável com 2 rodas utilizando controle moderno;}
+                \resumeItem{Implementação de um controle PID em um planta SMAR utilizando Foundation FieldBUS.}
+              \resumeItemListEnd
+          \resumeProjectHeading
+              {\textbf{Projetos pessoais}}{}
+              \resumeItemListStart
+                \resumeItem{Integração com a API do aplicativo de mensagens Telegram por meio de uma Raspberry Pi 3 para envio de mensagens automáticas;}
+                \resumeItem{Experiência com manufatura aditiva (impressão 3D).}
+              \resumeItemListEnd
+        \resumeSubHeadingListEnd
+    
+    %----------------------------------------
+    \section{Habilidades}
+        \begin{itemize}[leftmargin=0.15in, label={}]
+            \small  {\item{
+                {\textbf{Programação e simulação}}{: Python, C/C++, VHDL, MATLAB, Simulink, LabVIEW, SolidWorks, AutoCAD;} \\
+                {\textbf{Ferramentas profissionais}}{: Git, GitHub, \LaTeX, Trello, Linux, Windows e Pacote Office;} \\
+                {\textbf{Controle e Automação Industrial}}{: CLPs, SCADA, TIA Portal, Ladder;} \\
+                {\textbf{Soft Skills}}{: Liderança, Trabalho em equipe, Comunicação, Organização e Gestão de tempo;} \\
+                {\textbf{Adicionais}}{: Carteira de habilitação categoria B;}\\
+                {\textbf{Idiomas}}{: Português nativo, Inglês fluente.}
+
+                    }}
+        \end{itemize}
+    
+    %-------------------------------------------
+\end{document}
