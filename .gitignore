@@ -1,0 +1,8 @@
+.vscode/
+*.log
+*.synctex.gz
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
